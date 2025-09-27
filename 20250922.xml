@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<response>
+    <header>
+        <resultCode>00</resultCode>
+        <resultMsg>NORMAL_SERVICE</resultMsg>
+    </header>
+    <body>
+        <dataType>XML</dataType>
+        <items>
+            <item>
+                <baseDate>20250922</baseDate>
+                <baseTime>0200</baseTime>
+                <category>TMP</category>
+                <fcstDate>20250922</fcstDate>
+                <fcstTime>0300</fcstTime>
+                <fcstValue>13</fcstValue>
+                <nx>73</nx>
+                <ny>134</ny>
+            </item>
+            <item>
+                <baseDate>20250922</baseDate>
+                <baseTime>0200</baseTime>
+                <category>WSD</category>
+                <fcstDate>20250922</fcstDate>
+                <fcstTime>0300</fcstTime>
+                <fcstValue>1.3</fcstValue>
+                <nx>73</nx>
+                <ny>134</ny>
+            </item>
+            <item>
+                <baseDate>20250922</baseDate>
+                <baseTime>0200</baseTime>
+                <category>SKY</category>
+                <fcstDate>20250922</fcstDate>
+                <fcstTime>0300</fcstTime>
+                <fcstValue>1</fcstValue>
+                <nx>73</nx>
+                <ny>134</ny>
+            </item>
+        </items>
+    </body>
+</response>
